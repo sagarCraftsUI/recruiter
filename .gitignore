@@ -1,0 +1,40 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.fleet/
+.zed/
+
+# Logs
+*.log
+composer-install.log
+composer-output.txt
+composer-result.txt
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+assessment-ui/node_modules/
+assessment-ui/dist/
+
+# Laravel / PHP
+assessment-api/vendor/
+assessment-api/public/build/
+assessment-api/public/hot
+assessment-api/public/storage
+assessment-api/storage/*.key
+assessment-api/storage/pail
+assessment-api/bootstrap/cache/*.php
+assessment-api/.phpunit.result.cache
+assessment-api/.phpunit.cache/
+assessment-api/auth.json
+
+# Test / temp
+coverage/
+.tmp/
+tmp/
